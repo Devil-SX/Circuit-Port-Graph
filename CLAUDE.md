@@ -1,0 +1,1 @@
+Python Path:/home/saver/tools/miniconda3/envs/torch2_2/bin/python
